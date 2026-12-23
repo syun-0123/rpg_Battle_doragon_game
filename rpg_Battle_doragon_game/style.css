@@ -1,0 +1,173 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    padding: 15px;
+    background: #172b24;
+    color: white;
+    font-family: sans-serif;
+    display: flex;
+    justify-content: center;
+}
+
+.game-container {
+    width: 100%;
+    max-width: 950px;
+    text-align: center;
+}
+
+h1 {
+    font-size: 24px;
+    margin: 10px;
+    color: #ffe49b;
+}
+
+.status {
+    background: #294b3b;
+    padding: 12px;
+    border: 3px solid #668c57;
+    border-radius: 12px;
+}
+
+.status-info {
+    display: flex;
+    justify-content: space-around;
+    gap: 8px;
+    flex-wrap: wrap;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.hp-bar,
+.exp-bar {
+    width: 100%;
+    height: 12px;
+    background: #17231e;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-top: 6px;
+}
+
+#hpFill {
+    width: 100%;
+    height: 100%;
+    background: #e65b55;
+}
+
+#expFill {
+    width: 0%;
+    height: 100%;
+    background: #f6d45c;
+}
+
+.canvas-wrap {
+    position: relative;
+    margin-top: 12px;
+    border: 4px solid #a1b77a;
+    border-radius: 12px;
+    overflow: hidden;
+    background: #83bd6a;
+}
+
+canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.message {
+    position: absolute;
+    top: 12px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: white;
+    background: #263b30dd;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-weight: bold;
+    white-space: nowrap;
+    pointer-events: none;
+}
+
+.controls {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.move-controls button,
+.attack-button {
+    border: 2px solid #d3dca7;
+    border-radius: 12px;
+    background: #355c42;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    min-width: 52px;
+    min-height: 48px;
+    touch-action: none;
+    user-select: none;
+}
+
+.move-controls button:active,
+.attack-button:active {
+    background: #7b9e53;
+    transform: scale(0.96);
+}
+
+.move-controls div {
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+}
+
+.attack-button {
+    background: #b94b32;
+    padding: 12px 20px;
+    font-size: 16px;
+}
+
+.help {
+    color: #c7d6c7;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.restart-button {
+    padding: 10px 20px;
+    border: 0;
+    border-radius: 8px;
+    background: #e0bd66;
+    color: #263b30;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+@media (max-width: 500px) {
+    body {
+        padding: 6px;
+    }
+
+    h1 {
+        font-size: 19px;
+    }
+
+    .controls {
+        gap: 5px;
+    }
+
+    .move-controls button {
+        min-width: 43px;
+        min-height: 43px;
+    }
+
+    .attack-button {
+        padding: 10px;
+        font-size: 14px;
+    }
+}

@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ドラゴンの冒険</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="game-container">
+    <header class="status">
+      <h1>🐉 ドラゴンの冒険</h1>
+      <div class="status-info">
+        <span id="level">Lv.1</span>
+        <span id="hp">HP 100 / 100</span>
+        <span id="exp">EXP 0 / 30</span>
+      </div>
+      <div class="hp-bar">
+        <div id="hpFill"></div>
+      </div>
+      <div class="exp-bar">
+        <div id="expFill"></div>
+      </div>
+    </header>
+
+    <div class="canvas-wrap">
+      <canvas id="gameCanvas" width="900" height="560"></canvas>
+      <div id="message" class="message">冒険を始めよう！</div>
+    </div>
+
+    <section class="controls">
+      <div class="move-controls">
+        <button data-move="up">▲</button>
+        <div>
+          <button data-move="left">◀</button>
+          <button data-move="down">▼</button>
+          <button data-move="right">▶</button>
+        </div>
+      </div>
+
+      <button id="attackBtn" class="attack-button">
+        🔥 炎の攻撃
+      </button>
+    </section>
+
+    <p class="help">
+      PC：矢印キー・WASDで移動、スペースで攻撃<br>
+      スマホ：画面のボタンで操作
+    </p>
+
+    <button id="restartBtn" class="restart-button">
+      ゲームをリスタート
+    </button>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
